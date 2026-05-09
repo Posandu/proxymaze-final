@@ -1,3 +1,5 @@
+This was taken from the `final-version` branch of https://github.com/Posandu/kitkat-technical
+
 A proxy monitoring service built with [Elysia](https://elysiajs.com) and [Bun](https://bun.sh), backed by SQLite via [Drizzle ORM](https://orm.drizzle.team).
 
 ## Prerequisites
